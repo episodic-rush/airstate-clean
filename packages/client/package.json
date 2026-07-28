@@ -1,0 +1,51 @@
+{
+    "name": "@airstate/client",
+    "version": "3.0.1",
+    "description": "The AirState client core WebSocket communication library",
+    "main": "dist/index.mjs",
+    "types": "dist/index.d.mts",
+    "type": "module",
+    "scripts": {
+        "build": "tsc --project tsconfig.build.json",
+        "build:watch": "tsc --project tsconfig.build.json --watch --preserveWatchOutput",
+        "dev": "pnpm build:watch",
+        "test": "jest"
+    },
+    "dependencies": {
+        "@trpc/client": "11.1.2",
+        "nanoid": "^5.1.5",
+        "synchronization-atom": "^2.0.2",
+        "yjs": "^13.6.26"
+    },
+    "devDependencies": {
+        "@airstate/server": "workspace:*",
+        "@types/jest": "29.5.12",
+        "jest": "29.7.0",
+        "prettier": "3.5.3",
+        "ts-jest": "29.1.2",
+        "typescript": "5.8.3"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/airstate/core.git"
+    },
+    "keywords": [
+        "state",
+        "sync",
+        "realtime"
+    ],
+    "contributors": [
+        {
+            "name": "AirState",
+            "email": "hello@airstate.dev",
+            "url": "https://airstate.dev"
+        }
+    ],
+    "license": "MIT",
+    "include": [
+        "dist/**/*"
+    ],
+    "publishConfig": {
+        "access": "public"
+    }
+}

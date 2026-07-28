@@ -1,0 +1,42 @@
+{
+    "name": "@airstate/mono",
+    "version": "0.0.1",
+    "description": "",
+    "packageManager": "pnpm@10.12.1",
+    "keywords": [],
+    "type": "module",
+    "scripts": {
+        "dev": "turbo run dev --concurrency=8",
+        "build": "turbo run build",
+        "build:no-check": "turbo run build:no-check",
+        "shell:run": "docker compose run --rm --service-ports mono bash -l",
+        "shell": "docker compose exec mono bash -l",
+        "test": "vitest run",
+        "test:watch": "vitest",
+        "test": "vitest run",
+        "test:watch": "vitest",
+        "test:local": "TEST_MODE=local vitest run",
+        "test:remote": "TEST_MODE=remote vitest run",
+        "format": "prettier --write .",
+        "minor-release": "zx ./scripts/release/minor-release"
+    },
+    "volta": {
+        "node": "22.12.0"
+    },
+    "engines": {
+        "node": "22.12.0"
+    },
+    "devDependencies": {
+        "@changesets/cli": "^2.29.5",
+        "@types/semver-sort": "0.0.5",
+        "@types/supertest": "^7.2.1",
+        "@types/ws": "8.5.12",
+        "prettier": "3.5.3",
+        "semver-sort": "1.0.0",
+        "supertest": "^7.2.2",
+        "turbo": "2.5.2",
+        "vitest": "^4.1.10",
+        "ws": "8.18.0",
+        "zx": "^8.5.5"
+    }
+}
